@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hệ thống chính trị</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        .author {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        /* ===== MỤC LỚN ===== */
+        .main-btn {
+            width: 100%;
+            padding: 14px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 8px;
+            background: #6c63ff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .main-content {
+            display: none;
+            padding: 15px;
+            border-left: 4px solid #6c63ff;
+            margin-bottom: 10px;
+        }
+
+        /* ===== MỤC NHỎ ===== */
+        .sub-btn {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: none;
+            border-radius: 6px;
+            background: #f0f0f0;
+            cursor: pointer;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .sub-content {
+            display: none;
+            padding: 10px 15px;
+            margin-left: 15px;
+            border-left: 3px solid #ccc;
+        }
+
+        /* ===== MỤC RẤT NHỎ (CHI TIẾT) ===== */
+        .detail {
+            margin-top: 8px;
+            padding: 10px;
+            background: #fafafa;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>📚 Hệ thống chính trị</h2>
+    <div class="author">Tác giả: <strong>2/ Nguyễn Đình Linh</strong></div>
+
+    <!-- ===== MỤC 1 ===== -->
+<button class="main-btn" onclick="toggle('main1')">▶ Mục 1. Nguyên tắc đổi mới Hệ thống chính trị</button>
+<div id="main1" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub1-1')">➤ Mục 1.1. Kiên định vai trò lãnh đạo của Đảng Cộng sản Việt Nam</button>
+    <div id="sub1-1" class="sub-content">
+        <div class="detail">
+            Đổi mới hệ thống chính trị phải luôn bảo đảm và tăng cường vai trò lãnh đạo toàn diện của Đảng Cộng sản Việt Nam. 
+            Đây là nguyên tắc mang tính nền tảng nhằm giữ vững định hướng xã hội chủ nghĩa, bảo đảm sự ổn định chính trị 
+            và tạo điều kiện cho phát triển kinh tế – xã hội bền vững. Đồng thời, Đảng phải thường xuyên tự đổi mới, 
+            chỉnh đốn, nâng cao năng lực lãnh đạo và sức chiến đấu.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-2')">➤ Mục 1.2. Bảo đảm quyền làm chủ của Nhân dân</button>
+    <div id="sub1-2" class="sub-content">
+        <div class="detail">
+            Mọi hoạt động đổi mới phải hướng tới mục tiêu phát huy dân chủ xã hội chủ nghĩa, bảo đảm quyền lực thuộc về Nhân dân. 
+            Nhân dân tham gia vào quá trình xây dựng chính sách, giám sát hoạt động của bộ máy nhà nước và cán bộ, công chức. 
+            Đây vừa là mục tiêu vừa là động lực của công cuộc đổi mới hệ thống chính trị.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-3')">➤ Mục 1.3. Kết hợp đồng bộ giữa đổi mới kinh tế và đổi mới chính trị</button>
+    <div id="sub1-3" class="sub-content">
+        <div class="detail">
+            Đổi mới chính trị phải phù hợp với trình độ phát triển của nền kinh tế thị trường định hướng xã hội chủ nghĩa. 
+            Hai quá trình này cần được triển khai đồng bộ, trong đó đổi mới chính trị tạo môi trường ổn định và minh bạch 
+            cho phát triển kinh tế, còn thành tựu kinh tế là cơ sở vật chất để hoàn thiện hệ thống chính trị.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-4')">➤ Mục 1.4. Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa</button>
+    <div id="sub1-4" class="sub-content">
+        <div class="detail">
+            Nguyên tắc quan trọng là xây dựng Nhà nước pháp quyền của Nhân dân, do Nhân dân và vì Nhân dân, 
+            quản lý xã hội bằng Hiến pháp và pháp luật. Tất cả tổ chức và cá nhân đều phải hoạt động trong khuôn khổ pháp luật, 
+            góp phần nâng cao tính minh bạch, hiệu lực và hiệu quả quản trị quốc gia.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-5')">➤ Mục 1.5. Tinh gọn bộ máy, nâng cao hiệu lực và hiệu quả hoạt động</button>
+    <div id="sub1-5" class="sub-content">
+        <div class="detail">
+            Đổi mới hệ thống chính trị gắn với việc sắp xếp tổ chức bộ máy theo hướng tinh gọn, giảm chồng chéo chức năng, 
+            đẩy mạnh cải cách hành chính và chuyển đổi số trong quản lý nhà nước. Mục tiêu là xây dựng nền quản trị hiện đại, 
+            phục vụ người dân và doanh nghiệp tốt hơn.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-6')">➤ Mục 1.6. Tăng cường kiểm soát quyền lực và phòng, chống tham nhũng</button>
+    <div id="sub1-6" class="sub-content">
+        <div class="detail">
+            Kiểm soát quyền lực là yêu cầu tất yếu để hệ thống chính trị vận hành minh bạch và liêm chính. 
+            Việc hoàn thiện cơ chế giám sát, kiểm tra, xử lý vi phạm cùng với đẩy mạnh phòng, chống tham nhũng, 
+            tiêu cực giúp củng cố niềm tin của Nhân dân và nâng cao uy tín của bộ máy công quyền.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-7')">➤ Mục 1.7. Phát huy vai trò của Mặt trận Tổ quốc và các tổ chức chính trị – xã hội</button>
+    <div id="sub1-7" class="sub-content">
+        <div class="detail">
+            Đổi mới hệ thống chính trị cần tăng cường vai trò tập hợp khối đại đoàn kết toàn dân tộc thông qua 
+            Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị – xã hội. Các tổ chức này thực hiện chức năng 
+            giám sát, phản biện xã hội, bảo vệ quyền và lợi ích hợp pháp của đoàn viên, hội viên và Nhân dân.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-8')">➤ Mục 1.8. Chủ động hội nhập quốc tế gắn với giữ vững độc lập, chủ quyền</button>
+    <div id="sub1-8" class="sub-content">
+        <div class="detail">
+            Quá trình đổi mới phải phù hợp với xu thế toàn cầu hóa và hội nhập quốc tế, đồng thời kiên quyết bảo vệ 
+            độc lập, chủ quyền và lợi ích quốc gia – dân tộc. Việc tiếp thu có chọn lọc các giá trị quản trị tiến bộ 
+            trên thế giới giúp hệ thống chính trị ngày càng hiện đại nhưng vẫn giữ vững bản sắc và định hướng phát triển.
+        </div>
+    </div>
+
+</div>
+
+
+    <!-- ===== MỤC 2 ===== -->
+<button class="main-btn" onclick="toggle('main2')">▶ Mục 2. Nhiệm vụ, giải pháp đổi mới tổ chức và hoạt động của hệ thống chính trị trong giai đoạn hiện nay</button>
+<div id="main2" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub2-1')">➤ Mục 2.1. Tiếp tục xây dựng, chỉnh đốn Đảng</button>
+    <div id="sub2-1" class="sub-content">
+        <div class="detail">
+            Tập trung nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng; kiên quyết, kiên trì thực hiện công tác xây dựng, 
+            chỉnh đốn Đảng gắn với phòng, chống suy thoái về tư tưởng chính trị, đạo đức, lối sống. Đồng thời đẩy mạnh 
+            đấu tranh chống tham nhũng, tiêu cực; tăng cường kỷ luật, kỷ cương trong Đảng nhằm củng cố niềm tin của Nhân dân.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-2')">➤ Mục 2.2. Hoàn thiện tổ chức bộ máy của hệ thống chính trị theo hướng tinh gọn</button>
+    <div id="sub2-2" class="sub-content">
+        <div class="detail">
+            Tiếp tục sắp xếp tổ chức bộ máy từ trung ương đến địa phương theo hướng tinh gọn, hoạt động hiệu lực, hiệu quả; 
+            giảm tầng nấc trung gian, khắc phục chồng chéo chức năng, nhiệm vụ. Việc phân cấp, phân quyền cần rõ ràng, 
+            gắn với cơ chế kiểm tra, giám sát để nâng cao trách nhiệm của từng cấp, từng cơ quan.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-3')">➤ Mục 2.3. Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa hiện đại</button>
+    <div id="sub2-3" class="sub-content">
+        <div class="detail">
+            Đẩy mạnh hoàn thiện hệ thống pháp luật đồng bộ, thống nhất và khả thi; bảo đảm mọi tổ chức và cá nhân đều 
+            hoạt động theo Hiến pháp và pháp luật. Nâng cao chất lượng lập pháp, cải cách tư pháp, bảo đảm công lý, 
+            quyền con người và quyền công dân, đồng thời tăng cường tính minh bạch trong quản lý nhà nước.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-4')">➤ Mục 2.4. Đẩy mạnh cải cách hành chính và chuyển đổi số</button>
+    <div id="sub2-4" class="sub-content">
+        <div class="detail">
+            Tăng tốc cải cách thủ tục hành chính theo hướng đơn giản, thuận tiện, lấy người dân và doanh nghiệp làm trung tâm 
+            phục vụ. Phát triển chính phủ số, kinh tế số và xã hội số; ứng dụng công nghệ thông tin trong quản lý, điều hành 
+            nhằm nâng cao hiệu quả hoạt động của bộ máy nhà nước và chất lượng dịch vụ công.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-5')">➤ Mục 2.5. Xây dựng đội ngũ cán bộ, công chức có phẩm chất và năng lực</button>
+    <div id="sub2-5" class="sub-content">
+        <div class="detail">
+            Tập trung đào tạo, bồi dưỡng đội ngũ cán bộ có bản lĩnh chính trị vững vàng, đạo đức trong sáng, chuyên môn cao 
+            và tư duy đổi mới. Thực hiện tốt công tác tuyển dụng, đánh giá, quy hoạch và luân chuyển cán bộ; đồng thời 
+            kiểm soát quyền lực trong công tác cán bộ để ngăn ngừa tiêu cực.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-6')">➤ Mục 2.6. Phát huy dân chủ và tăng cường sự tham gia của Nhân dân</button>
+    <div id="sub2-6" class="sub-content">
+        <div class="detail">
+            Mở rộng dân chủ đi đôi với giữ vững kỷ luật, kỷ cương xã hội. Tạo điều kiện để Nhân dân tham gia góp ý, 
+            phản biện chính sách, giám sát hoạt động của cơ quan công quyền. Thực hiện tốt phương châm “dân biết, 
+            dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng”.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-7')">➤ Mục 2.7. Nâng cao vai trò của Mặt trận Tổ quốc và các tổ chức chính trị – xã hội</button>
+    <div id="sub2-7" class="sub-content">
+        <div class="detail">
+            Đổi mới nội dung và phương thức hoạt động của Mặt trận Tổ quốc Việt Nam cùng các đoàn thể để đáp ứng yêu cầu 
+            mới của đất nước. Tăng cường chức năng giám sát, phản biện xã hội; củng cố khối đại đoàn kết toàn dân tộc 
+            và tạo sự đồng thuận xã hội.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-8')">➤ Mục 2.8. Tăng cường kiểm soát quyền lực, phòng chống tham nhũng, tiêu cực</button>
+    <div id="sub2-8" class="sub-content">
+        <div class="detail">
+            Hoàn thiện cơ chế kiểm soát quyền lực giữa các cơ quan trong hệ thống chính trị; nâng cao hiệu quả công tác 
+            thanh tra, kiểm tra, kiểm toán. Kiên quyết xử lý các hành vi tham nhũng, lợi ích nhóm, lãng phí; xây dựng 
+            nền hành chính liêm chính, minh bạch.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-9')">➤ Mục 2.9. Chủ động hội nhập quốc tế và nâng cao năng lực quản trị quốc gia</button>
+    <div id="sub2-9" class="sub-content">
+        <div class="detail">
+            Tích cực tiếp thu kinh nghiệm quản trị hiện đại của thế giới, đồng thời bảo đảm giữ vững độc lập, chủ quyền 
+            và định hướng xã hội chủ nghĩa. Nâng cao năng lực dự báo, hoạch định chiến lược và khả năng ứng phó với 
+            các thách thức toàn cầu nhằm bảo đảm phát triển nhanh và bền vững.
+        </div>
+    </div>
+
+</div>
+
+    <!-- ===== MỤC 3 ===== -->
+<button class="main-btn" onclick="toggle('main3')">▶ Mục 3: Những bộ phận trong hệ thống chính trị Việt Nam</button>
+<div id="main3" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub31')">▶ 3.1 Đảng Cộng sản Việt Nam</button>
+    <div id="sub31" class="sub-content">
+        <div class="detail">
+            Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội. Đảng đề ra đường lối, chiến lược phát triển đất nước,
+            định hướng các chính sách lớn về kinh tế, chính trị, văn hóa, quốc phòng và đối ngoại.
+
+            Đảng hoạt động theo nguyên tắc tập trung dân chủ, có hệ thống tổ chức từ Trung ương đến cơ sở. Cơ quan lãnh đạo cao nhất
+            là Đại hội đại biểu toàn quốc (thường tổ chức 5 năm một lần). Giữa hai kỳ Đại hội, Ban Chấp hành Trung ương giữ vai trò lãnh đạo;
+            Bộ Chính trị và Ban Bí thư điều hành các công việc quan trọng thường xuyên.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub32')">▶ 3.2 Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam</button>
+    <div id="sub32" class="sub-content">
+        <div class="detail">
+            Nhà nước là trụ cột trung tâm của hệ thống chính trị, thực hiện quyền lực nhân dân thông qua pháp luật và bộ máy quản lý. <br>
+
+            • Quốc hội: Cơ quan đại biểu cao nhất của nhân dân, giữ quyền lập hiến và lập pháp, quyết định các vấn đề quan trọng của đất nước
+            và giám sát tối cao đối với toàn bộ hoạt động của Nhà nước.<br>
+
+
+            • Chủ tịch nước: Nguyên thủ quốc gia, thay mặt nước về đối nội và đối ngoại, thống lĩnh lực lượng vũ trang nhân dân.<br>
+
+
+            • Chính phủ: Cơ quan hành chính nhà nước cao nhất, tổ chức thi hành Hiến pháp và pháp luật, quản lý các lĩnh vực kinh tế – xã hội.<br>
+
+            • Tòa án nhân dân: Cơ quan xét xử, thực hiện quyền tư pháp nhằm bảo vệ công lý, quyền con người và trật tự pháp luật.<br>
+
+            • Viện kiểm sát nhân dân: Thực hành quyền công tố và kiểm sát hoạt động tư pháp, bảo đảm pháp luật được chấp hành nghiêm chỉnh.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub33')">▶ 3.3 Mặt trận Tổ quốc Việt Nam</button>
+    <div id="sub33" class="sub-content">
+        <div class="detail">
+            Mặt trận Tổ quốc Việt Nam là liên minh chính trị và tổ chức đại diện cho khối đại đoàn kết toàn dân tộc.<br>
+            Mặt trận tập hợp các tổ chức chính trị – xã hội, tổ chức xã hội và cá nhân tiêu biểu.<br>
+<br>
+            Vai trò chính gồm:<br>
+            • Phát huy sức mạnh đoàn kết dân tộc  <br>
+            • Tham gia xây dựng Đảng và Nhà nước <br> 
+            • Giám sát, phản biện xã hội  <br>
+            • Vận động nhân dân thực hiện chủ trương, chính sách và pháp luật
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub34')">▶ 3.4 Các tổ chức chính trị – xã hội</button>
+    <div id="sub34" class="sub-content">
+        <div class="detail">
+            Đây là những tổ chức đại diện cho quyền và lợi ích hợp pháp của các tầng lớp nhân dân, đồng thời là cầu nối giữa nhân dân với Đảng và Nhà nước.<br>
+<br>
+            Một số tổ chức tiêu biểu:<br>
+            • Tổng Liên đoàn Lao động Việt Nam – đại diện cho người lao động  <br>
+            • Đoàn Thanh niên Cộng sản Hồ Chí Minh – tổ chức của thanh niên Việt Nam  <br>
+            • Hội Liên hiệp Phụ nữ Việt Nam – bảo vệ quyền lợi phụ nữ và thúc đẩy bình đẳng giới  <br>
+            • Hội Nông dân Việt Nam – đại diện giai cấp nông dân  <br>
+            • Hội Cựu chiến binh Việt Nam – tập hợp những người từng phục vụ trong quân đội
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub35')">▶ 3.5 Quan hệ giữa các bộ phận trong hệ thống chính trị</button>
+    <div id="sub35" class="sub-content">
+        <div class="detail">
+            Các bộ phận của hệ thống chính trị Việt Nam hoạt động trong cơ chế phối hợp thống nhất:<br>
+<br>
+            • Đảng lãnh đạo bằng chủ trương và định hướng chiến lược.  <br>
+            • Nhà nước quản lý xã hội bằng pháp luật và chính sách. <br> 
+            • Mặt trận Tổ quốc và các tổ chức chính trị – xã hội tuyên truyền, vận động nhân dân và tham gia giám sát.<br>
+<br>
+            Sự phối hợp này nhằm bảo đảm quyền lực thuộc về nhân dân, đồng thời giữ vững ổn định chính trị và thúc đẩy phát triển đất nước.
+        </div>
+    </div>
+
+</div>
+
+
+    <!-- ===== MỤC 4 ===== -->
+<button class="main-btn" onclick="toggle('main4')">▶ Mục 4: Cấu trúc hệ thống chính trị ở Việt Nam</button>
+<div id="main4" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub41')">▶ 4.1 Khái niệm và đặc điểm chung của cấu trúc hệ thống chính trị</button>
+    <div id="sub41" class="sub-content">
+        <div class="detail">
+            Hệ thống chính trị Việt Nam là tổng thể các tổ chức chính trị được tổ chức và hoạt động theo Hiến pháp và pháp luật,
+            nhằm thực hiện quyền lực của Nhân dân. Cấu trúc của hệ thống được xây dựng theo nguyên tắc thống nhất quyền lực,
+            có sự phân công, phối hợp và kiểm soát giữa các cơ quan trong việc thực hiện quyền lập pháp, hành pháp và tư pháp.
+
+            Đặc trưng nổi bật là đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, bảo đảm mục tiêu phát triển đất nước theo định hướng
+            xã hội chủ nghĩa, đồng thời phát huy quyền làm chủ của Nhân dân.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub42')">▶ 4.2 Đảng Cộng sản Việt Nam trong cấu trúc hệ thống chính trị</button>
+    <div id="sub42" class="sub-content">
+        <div class="detail">
+            Đảng Cộng sản Việt Nam giữ vai trò hạt nhân lãnh đạo toàn bộ hệ thống chính trị. Đảng đề ra cương lĩnh, chiến lược,
+            các chủ trương và định hướng lớn để phát triển đất nước.
+
+            Sự lãnh đạo của Đảng được thực hiện thông qua công tác tổ chức cán bộ, định hướng chính sách, kiểm tra giám sát
+            và công tác tư tưởng. Tuy không thay thế chức năng quản lý của Nhà nước, nhưng Đảng bảo đảm cho hệ thống chính trị
+            vận hành thống nhất, hiệu lực và đúng mục tiêu phát triển.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub43')">▶ 4.3 Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam</button>
+    <div id="sub43" class="sub-content">
+        <div class="detail">
+            Nhà nước là trung tâm tổ chức thực thi quyền lực trong hệ thống chính trị, đại diện cho ý chí và quyền lợi của Nhân dân.
+            Bộ máy nhà nước được tổ chức từ Trung ương đến địa phương.
+<br>
+            • Quốc hội thực hiện quyền lập pháp và quyết định các vấn đề quan trọng của quốc gia.  <br>
+            • Chính phủ là cơ quan hành chính cao nhất, quản lý mọi mặt đời sống xã hội.  <br>
+            • Tòa án nhân dân và Viện kiểm sát nhân dân thực hiện quyền tư pháp, bảo vệ công lý và pháp luật.  <br>
+
+            Nhà nước quản lý xã hội bằng Hiến pháp và pháp luật, đồng thời thúc đẩy phát triển kinh tế, bảo đảm an sinh xã hội,
+            giữ vững quốc phòng và an ninh.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub44')">▶ 4.4 Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên</button>
+    <div id="sub44" class="sub-content">
+        <div class="detail">
+            Mặt trận Tổ quốc Việt Nam là bộ phận quan trọng trong cấu trúc hệ thống chính trị, đóng vai trò tập hợp,
+            củng cố khối đại đoàn kết toàn dân tộc.<br>
+
+            Tổ chức này cùng các thành viên thực hiện các chức năng:<br>
+            • Tuyên truyền, vận động Nhân dân thực hiện đường lối của Đảng và pháp luật của Nhà nước  <br>
+            • Tham gia xây dựng chính quyền  <br>
+            • Thực hiện giám sát và phản biện xã hội  <br>
+            • Bảo vệ quyền và lợi ích hợp pháp của Nhân dân
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub45')">▶ 4.5 Các tổ chức chính trị – xã hội trong hệ thống</button>
+    <div id="sub45" class="sub-content">
+        <div class="detail">
+            Các tổ chức chính trị – xã hội là cầu nối giữa Nhà nước với Nhân dân, đại diện cho các tầng lớp xã hội khác nhau.
+            Những tổ chức tiêu biểu gồm:<br>
+
+            • Tổng Liên đoàn Lao động Việt Nam  <br>
+            • Đoàn Thanh niên Cộng sản Hồ Chí Minh  <br>
+            • Hội Liên hiệp Phụ nữ Việt Nam  <br>
+            • Hội Nông dân Việt Nam  <br>
+            • Hội Cựu chiến binh Việt Nam  <br>
+
+            Các tổ chức này góp phần phát huy dân chủ, tăng cường đồng thuận xã hội và huy động nguồn lực cho phát triển đất nước.
+        </div>
+    </div>
+
+<button class="sub-btn" onclick="toggle('sub4-6')">➤ 4.6: Hệ thống chính trị ở địa phương (mô hình 2 cấp)</button>
+<div id="sub4-6" class="sub-content">
+    <div class="detail">
+        Sau quá trình sắp xếp tổ chức bộ máy nhà nước theo hướng tinh gọn, hệ thống chính trị ở địa phương Việt Nam được tổ chức theo mô hình chính quyền địa phương 2 cấp, thay vì 3 cấp như trước đây. Việc đổi mới này nhằm giảm tầng nấc trung gian, nâng cao hiệu lực, hiệu quả quản lý nhà nước và phục vụ Nhân dân tốt hơn.
+
+        <br><br><b>• Cấp tỉnh (tỉnh và thành phố trực thuộc Trung ương):</b><br>
+        Đây là cấp chính quyền địa phương cao nhất, giữ vai trò lãnh đạo và quản lý toàn diện các lĩnh vực phát triển kinh tế – xã hội, quốc phòng, an ninh và đối ngoại trên địa bàn. 
+        Cấp tỉnh ban hành các chính sách cụ thể phù hợp với chiến lược phát triển quốc gia, đồng thời phân bổ nguồn lực, điều phối các chương trình lớn và kiểm tra việc thực hiện ở cấp cơ sở.
+
+        <br><br><b>• Cấp cơ sở (xã, phường, thị trấn sau sắp xếp):</b><br>
+        Là cấp chính quyền trực tiếp gắn bó với Nhân dân, nơi triển khai các chủ trương của Đảng và chính sách, pháp luật của Nhà nước vào thực tiễn đời sống. 
+        Chính quyền cấp cơ sở tập trung giải quyết thủ tục hành chính, cung cấp dịch vụ công, bảo đảm an sinh xã hội, giữ gìn trật tự và phát huy quyền làm chủ của người dân.
+
+        <br><br><b>• Ý nghĩa của mô hình 2 cấp:</b><br>
+        - Tinh giản bộ máy, giảm chồng chéo chức năng và tiết kiệm ngân sách.<br>
+        - Rút ngắn quy trình xử lý công việc, giúp quyết định quản lý được thực hiện nhanh hơn.<br>
+        - Tăng tính chủ động cho cấp cơ sở đi đôi với cơ chế kiểm tra, giám sát chặt chẽ từ cấp tỉnh.<br>
+        - Phù hợp với xu hướng cải cách hành chính và xây dựng nền quản trị hiện đại.
+
+        <br><br>
+        Việc tổ chức chính quyền địa phương theo 2 cấp được xem là bước cải cách quan trọng, góp phần xây dựng hệ thống chính trị tinh gọn, hoạt động hiệu lực, hiệu quả và đáp ứng yêu cầu phát triển đất nước trong giai đoạn mới.
+    </div>
+</div>
+
+
+    <button class="sub-btn" onclick="toggle('sub47')">▶ 4.7 Cơ chế phối hợp trong cấu trúc hệ thống chính trị</button>
+    <div id="sub47" class="sub-content">
+        <div class="detail">
+            Cấu trúc hệ thống chính trị Việt Nam vận hành theo cơ chế:
+            <b>Đảng lãnh đạo – Nhà nước quản lý – Nhân dân làm chủ.</b>
+
+            Các bộ phận không hoạt động tách rời mà có sự phối hợp chặt chẽ:
+            • Đảng định hướng và lãnh đạo  
+            • Nhà nước tổ chức thực hiện  
+            • Nhân dân tham gia quản lý xã hội và giám sát quyền lực  
+
+            Cơ chế này giúp bảo đảm ổn định chính trị, tăng hiệu quả quản trị quốc gia và hướng tới phát triển bền vững.
+        </div>
+    </div>
+
+</div>
+
+    <!-- ===== MỤC 4 ===== -->
+<button class="main-btn" onclick="toggle('main5')">▶ Mục 5. Phân cấp đơn vị hành chính (Mô hình chính quyền địa phương 2 cấp)</button>
+<div id="main5" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub5-1')">➤ Mục 5.1. Khái quát mô hình chính quyền địa phương 2 cấp</button>
+    <div id="sub5-1" class="sub-content">
+        <div class="detail">
+            - Từ năm 2025, Việt Nam triển khai mô hình chính quyền địa phương <b>2 cấp</b> nhằm tinh gọn bộ máy và nâng cao hiệu quả quản lý nhà nước.<br><br>
+
+            - Theo mô hình mới, hệ thống chính quyền địa phương chỉ còn:<br>
+            + <b>Cấp tỉnh (hoặc thành phố trực thuộc Trung ương)</b><br>
+            + <b>Cấp xã (xã, phường, thị trấn)</b><br><br>
+
+            - <b>Cấp huyện đã được bãi bỏ</b>, đánh dấu bước cải cách hành chính quan trọng hướng tới nền quản trị hiện đại, phục vụ người dân tốt hơn.<br><br>
+
+            - Chính quyền ở mỗi cấp đều gồm hai cơ quan cơ bản:<br>
+            + Hội đồng nhân dân (cơ quan quyền lực nhà nước ở địa phương)<br>
+            + Ủy ban nhân dân (cơ quan hành chính nhà nước).
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub5-2')">➤ Mục 5.2. Cấp tỉnh – Trung tâm quản lý vùng lãnh thổ</button>
+    <div id="sub5-2" class="sub-content">
+        <div class="detail">
+            - Cấp tỉnh là cấp hành chính cao nhất trong hệ thống địa phương, gồm:<br>
+            + Tỉnh<br>
+            + Thành phố trực thuộc Trung ương.<br><br>
+
+            - Vai trò chính:<br>
+            + Ban hành chính sách phát triển kinh tế – xã hội phù hợp với chiến lược quốc gia.<br>
+            + Quản lý ngân sách, đầu tư công, quy hoạch và hạ tầng lớn.<br>
+            + Điều phối hoạt động giữa các đơn vị cấp xã.<br>
+            + Bảo đảm quốc phòng, an ninh và trật tự xã hội trên địa bàn.<br><br>
+
+            - Cấp tỉnh được tăng cường thẩm quyền để giảm trung gian quản lý, giúp quá trình ra quyết định nhanh và hiệu quả hơn.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub5-3')">➤ Mục 5.3. Cấp xã – Nền tảng quản trị gần dân</button>
+    <div id="sub5-3" class="sub-content">
+        <div class="detail">
+            - Cấp xã là cấp chính quyền trực tiếp tiếp xúc và giải quyết công việc hằng ngày của người dân.<br><br>
+
+            - Bao gồm:<br>
+            + Xã (khu vực nông thôn)<br>
+            + Phường (khu vực đô thị)<br>
+            + Thị trấn.<br><br>
+
+            - Nhiệm vụ chủ yếu:<br>
+            + Tổ chức thực thi pháp luật và chính sách tại cơ sở.<br>
+            + Giải quyết thủ tục hành chính cho người dân và doanh nghiệp.<br>
+            + Quản lý đất đai, dân cư, trật tự địa phương.<br>
+            + Phát triển cộng đồng và bảo đảm an sinh xã hội.<br><br>
+
+            - Trong mô hình mới, cấp xã được trao thêm nhiệm vụ và quyền hạn để nâng cao tính chủ động.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub5-4')">➤ Mục 5.4. Ý nghĩa của việc bỏ cấp huyện</button>
+    <div id="sub5-4" class="sub-content">
+        <div class="detail">
+            - Việc loại bỏ cấp trung gian giúp <b>tinh giản bộ máy</b>, giảm chồng chéo chức năng và tiết kiệm ngân sách.<br><br>
+
+            - Tạo điều kiện:<br>
+            + Rút ngắn quy trình xử lý công việc.<br>
+            + Tăng tốc độ giải quyết thủ tục hành chính.<br>
+            + Nâng cao trách nhiệm của từng cấp chính quyền.<br><br>
+
+            - Đây được xem là bước chuyển lớn trong cải cách hành chính, hướng tới nền quản trị hiệu quả, minh bạch và lấy người dân làm trung tâm.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub5-5')">➤ Mục 5.5. Định hướng phát triển của mô hình mới</button>
+    <div id="sub5-5" class="sub-content">
+        <div class="detail">
+            - Xây dựng nền hành chính <b>tinh gọn – hiện đại – số hóa</b>.<br><br>
+
+            - Đẩy mạnh phân quyền đi đôi với kiểm tra, giám sát.<br><br>
+
+            - Nâng cao chất lượng đội ngũ cán bộ, công chức địa phương.<br><br>
+
+            - Tăng khả năng phục vụ người dân, doanh nghiệp và thúc đẩy phát triển bền vững.<br><br>
+
+            - Mô hình chính quyền 2 cấp được kỳ vọng tạo ra bước đột phá trong quản lý nhà nước và phát triển quốc gia trong giai đoạn mới.
+        </div>
+    </div>
+
+</div>
+
+    <!-- ===== MỤC 4 ===== -->
+<button class="main-btn" onclick="toggle('main6')">▶ Mục 6: Bộ máy nhà nước (Theo Hiến pháp 2013, sửa đổi – bổ sung hiện hành)</button>
+<div id="main6" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub6-1')">➤ Mục 6.1: Khái quát về bộ máy nhà nước Việt Nam</button>
+    <div id="sub6-1" class="sub-content">
+        <div class="detail">
+            Bộ máy nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được tổ chức theo Hiến pháp năm 2013 và các văn bản sửa đổi, bổ sung hiện hành. 
+            Nhà nước Việt Nam là nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân và vì Nhân dân.
+
+            Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp và kiểm soát giữa các cơ quan trong việc thực hiện 
+            ba quyền cơ bản: lập pháp, hành pháp và tư pháp. Hệ thống được tổ chức từ Trung ương đến địa phương nhằm bảo đảm 
+            quản lý toàn diện đất nước, giữ vững ổn định chính trị và phát triển kinh tế – xã hội.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-2')">➤ Mục 6.2: Cơ quan quyền lực nhà nước – Quốc hội và Hội đồng nhân dân</button>
+    <div id="sub6-2" class="sub-content">
+        <div class="detail">
+            Quốc hội là cơ quan đại biểu cao nhất của Nhân dân và là cơ quan quyền lực nhà nước cao nhất. Quốc hội thực hiện quyền lập hiến, 
+            quyền lập pháp, quyết định các vấn đề quan trọng của đất nước và giám sát tối cao đối với toàn bộ hoạt động của Nhà nước.
+
+            Ở địa phương, Hội đồng nhân dân là cơ quan quyền lực nhà nước tại từng cấp, do Nhân dân trực tiếp bầu ra, đại diện cho ý chí 
+            và nguyện vọng của Nhân dân địa phương, quyết định các vấn đề phát triển kinh tế – xã hội và giám sát hoạt động của chính quyền địa phương.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-3')">➤ Mục 6.3: Chủ tịch nước</button>
+    <div id="sub6-3" class="sub-content">
+        <div class="detail">
+            Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại. 
+            Chủ tịch nước do Quốc hội bầu và chịu trách nhiệm trước Quốc hội.
+
+            Nhiệm vụ, quyền hạn của Chủ tịch nước bao gồm: công bố Hiến pháp, luật; thống lĩnh lực lượng vũ trang nhân dân; 
+            giữ chức Chủ tịch Hội đồng Quốc phòng và An ninh; bổ nhiệm một số chức danh quan trọng; tham gia quyết định 
+            các vấn đề về quốc phòng, an ninh và đối ngoại.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-4')">➤ Mục 6.4: Chính phủ – Cơ quan hành chính nhà nước cao nhất</button>
+    <div id="sub6-4" class="sub-content">
+        <div class="detail">
+            Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp và là cơ quan chấp hành của Quốc hội. 
+            Chính phủ tổ chức thi hành Hiến pháp và pháp luật, quản lý thống nhất các lĩnh vực của đời sống xã hội như kinh tế, 
+            văn hóa, giáo dục, quốc phòng, an ninh và đối ngoại.
+
+            Chính phủ gồm Thủ tướng, các Phó Thủ tướng, Bộ trưởng và Thủ trưởng cơ quan ngang bộ. 
+            Ở địa phương, Ủy ban nhân dân các cấp là cơ quan hành chính nhà nước, chịu trách nhiệm tổ chức thực hiện pháp luật 
+            và các quyết định của cơ quan nhà nước cấp trên.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-5')">➤ Mục 6.5: Tòa án nhân dân – Cơ quan xét xử</button>
+    <div id="sub6-5" class="sub-content">
+        <div class="detail">
+            Tòa án nhân dân là cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền tư pháp. 
+            Hệ thống Tòa án bao gồm Tòa án nhân dân tối cao và các Tòa án nhân dân ở địa phương.
+
+            Hoạt động xét xử nhằm bảo vệ công lý, quyền con người, quyền công dân, bảo vệ chế độ xã hội chủ nghĩa, 
+            lợi ích của Nhà nước và tổ chức, cá nhân; đồng thời góp phần giáo dục công dân tuân thủ pháp luật.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-6')">➤ Mục 6.6: Viện kiểm sát nhân dân – Cơ quan kiểm sát hoạt động tư pháp</button>
+    <div id="sub6-6" class="sub-content">
+        <div class="detail">
+            Viện kiểm sát nhân dân thực hành quyền công tố và kiểm sát hoạt động tư pháp nhằm bảo đảm pháp luật được chấp hành nghiêm chỉnh 
+            và thống nhất. Hệ thống này gồm Viện kiểm sát nhân dân tối cao và các Viện kiểm sát địa phương.
+
+            Cơ quan này đóng vai trò quan trọng trong phòng, chống oan sai, bỏ lọt tội phạm và bảo đảm tính thượng tôn pháp luật 
+            trong quá trình điều tra, truy tố và xét xử.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-7')">➤ Mục 6.7: Chính quyền địa phương</button>
+    <div id="sub6-7" class="sub-content">
+        <div class="detail">
+            Chính quyền địa phương được tổ chức phù hợp với đặc điểm nông thôn, đô thị, hải đảo và đơn vị hành chính – kinh tế đặc biệt 
+            (khi được thành lập). Cấu trúc cơ bản gồm Hội đồng nhân dân và Ủy ban nhân dân.
+
+            Mô hình này giúp tăng cường phân cấp, nâng cao hiệu lực quản lý nhà nước, đồng thời phát huy tính chủ động, sáng tạo 
+            của từng địa phương trong phát triển kinh tế – xã hội và phục vụ Nhân dân.
+        </div>
+    </div>
+
+</div>
+
+
+</div>
+
+<script>
+    function toggle(id) {
+        const el = document.getElementById(id);
+        el.style.display = (el.style.display === "block") ? "none" : "block";
+    }
+</script>
+
+</body>
+</html>
